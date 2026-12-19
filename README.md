@@ -3,7 +3,7 @@
 
 # Mathéo Pérodeau
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=900&color=7C3AED&center=true&vCenter=true&width=680&height=45&lines=D%C3%A9veloppeur+backend+%26+infrastructure%3BTypeScript+%C2%B7+JavaScript+%C2%B7+Java+%C2%B7+Kotlin+%C2%B7+Astro%3B21+projets+publi%C3%A9s+%C2%B7+8+en+production%3B3+067+commits+%C2%B7+597+pull+requests" alt="Développeur backend & infrastructure" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=900&color=7C3AED&center=true&vCenter=true&width=680&height=45&lines=D%C3%A9veloppeur+backend+%26+infrastructure%3BTypeScript+%C2%B7+JavaScript+%C2%B7+Java+%C2%B7+Kotlin+%C2%B7+Astro%3B21+projets+publi%C3%A9s+%C2%B7+8+en+production%3B3+072+commits+%C2%B7+599+pull+requests" alt="Développeur backend & infrastructure" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-matheo--1712.github.io-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://matheo-1712.github.io)
 [![Email](https://img.shields.io/badge/Email-perod.matheo%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:perod.matheo@gmail.com)
@@ -23,9 +23,9 @@ Je construis et j'exploite l'infrastructure d'une communauté de joueurs : APIs 
 
 <div align="center">
 
-[![Commits](https://img.shields.io/badge/Commits-3%20067-7C3AED?style=for-the-badge)](https://github.com/search?q=author%3Amatheo-1712&type=commits)
-[![Pull requests](https://img.shields.io/badge/Pull%20requests-597-7C3AED?style=for-the-badge)](https://github.com/search?q=author%3Amatheo-1712%20type%3Apr&type=pullrequests)
-[![Fusionnées](https://img.shields.io/badge/Fusionn%C3%A9es-584%20%2F%20597-16A34A?style=for-the-badge)](https://github.com/search?q=author%3Amatheo-1712%20type%3Apr%20is%3Amerged&type=pullrequests)
+[![Commits](https://img.shields.io/badge/Commits-3%20072-7C3AED?style=for-the-badge)](https://github.com/search?q=author%3Amatheo-1712&type=commits)
+[![Pull requests](https://img.shields.io/badge/Pull%20requests-599-7C3AED?style=for-the-badge)](https://github.com/search?q=author%3Amatheo-1712%20type%3Apr&type=pullrequests)
+[![Fusionnées](https://img.shields.io/badge/Fusionn%C3%A9es-586%20%2F%20599-16A34A?style=for-the-badge)](https://github.com/search?q=author%3Amatheo-1712%20type%3Apr%20is%3Amerged&type=pullrequests)
 [![Issues](https://img.shields.io/badge/Issues-280-7C3AED?style=for-the-badge)](https://github.com/search?q=author%3Amatheo-1712%20type%3Aissue&type=issues)
 [![Dépôts](https://img.shields.io/badge/D%C3%A9p%C3%B4ts-39-7C3AED?style=for-the-badge)](https://github.com/matheo-1712?tab=repositories)
 [![Projets publiés](https://img.shields.io/badge/Projets%20publi%C3%A9s-21-7C3AED?style=for-the-badge)](https://matheo-1712.github.io)
@@ -256,6 +256,6 @@ la veille, au lieu de se vider.
 [![CV](https://img.shields.io/badge/CV-PDF-DC2626?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://matheo-1712.github.io/cv.pdf)
 [![L'Antre des Loutres](https://img.shields.io/badge/Org-L'Antre%20des%20Loutres-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/L-Antre-des-Loutres)
 
-<sub>21 projets collectés · 8 en production · généré automatiquement le 2026-12-18</sub>
+<sub>21 projets collectés · 8 en production · généré automatiquement le 2026-12-19</sub>
 
 </div>
