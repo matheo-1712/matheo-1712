@@ -3,7 +3,7 @@
 
 # Mathéo Pérodeau
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=900&color=7C3AED&center=true&vCenter=true&width=680&height=45&lines=D%C3%A9veloppeur+backend+%26+infrastructure%3BTypeScript+%C2%B7+JavaScript+%C2%B7+Java+%C2%B7+Kotlin+%C2%B7+Astro%3B21+projets+publi%C3%A9s+%C2%B7+8+en+production%3B3+075+commits+%C2%B7+600+pull+requests" alt="Développeur backend & infrastructure" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=900&color=7C3AED&center=true&vCenter=true&width=680&height=45&lines=D%C3%A9veloppeur+backend+%26+infrastructure%3BTypeScript+%C2%B7+JavaScript+%C2%B7+Java+%C2%B7+Kotlin+%C2%B7+Astro%3B24+projets+publi%C3%A9s+%C2%B7+8+en+production%3B3+096+commits+%C2%B7+602+pull+requests" alt="Développeur backend & infrastructure" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-matheo--1712.github.io-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://matheo-1712.github.io)
 [![Email](https://img.shields.io/badge/Email-perod.matheo%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:perod.matheo@gmail.com)
@@ -23,15 +23,15 @@ Je construis et j'exploite l'infrastructure d'une communauté de joueurs : APIs 
 
 <div align="center">
 
-[![Commits](https://img.shields.io/badge/Commits-3%20075-7C3AED?style=for-the-badge)](https://github.com/search?q=author%3Amatheo-1712&type=commits)
-[![Pull requests](https://img.shields.io/badge/Pull%20requests-600-7C3AED?style=for-the-badge)](https://github.com/search?q=author%3Amatheo-1712%20type%3Apr&type=pullrequests)
-[![Fusionnées](https://img.shields.io/badge/Fusionn%C3%A9es-587%20%2F%20600-16A34A?style=for-the-badge)](https://github.com/search?q=author%3Amatheo-1712%20type%3Apr%20is%3Amerged&type=pullrequests)
+[![Commits](https://img.shields.io/badge/Commits-3%20096-7C3AED?style=for-the-badge)](https://github.com/search?q=author%3Amatheo-1712&type=commits)
+[![Pull requests](https://img.shields.io/badge/Pull%20requests-602-7C3AED?style=for-the-badge)](https://github.com/search?q=author%3Amatheo-1712%20type%3Apr&type=pullrequests)
+[![Fusionnées](https://img.shields.io/badge/Fusionn%C3%A9es-589%20%2F%20602-16A34A?style=for-the-badge)](https://github.com/search?q=author%3Amatheo-1712%20type%3Apr%20is%3Amerged&type=pullrequests)
 [![Issues](https://img.shields.io/badge/Issues-280-7C3AED?style=for-the-badge)](https://github.com/search?q=author%3Amatheo-1712%20type%3Aissue&type=issues)
 [![Dépôts](https://img.shields.io/badge/D%C3%A9p%C3%B4ts-39-7C3AED?style=for-the-badge)](https://github.com/matheo-1712?tab=repositories)
-[![Projets publiés](https://img.shields.io/badge/Projets%20publi%C3%A9s-21-7C3AED?style=for-the-badge)](https://matheo-1712.github.io)
+[![Projets publiés](https://img.shields.io/badge/Projets%20publi%C3%A9s-24-7C3AED?style=for-the-badge)](https://matheo-1712.github.io)
 [![En production](https://img.shields.io/badge/En%20production-8-16A34A?style=for-the-badge)](https://matheo-1712.github.io)
 [![Commits en équipe](https://img.shields.io/badge/Commits%20en%20%C3%A9quipe-52%20%25-16A34A?style=for-the-badge)](https://github.com/search?q=author%3Amatheo-1712%20org%3AL-Antre-des-Loutres&type=commits)
-![Étoiles reçues](https://img.shields.io/badge/%C3%89toiles%20re%C3%A7ues-18-64748B?style=for-the-badge)
+![Étoiles reçues](https://img.shields.io/badge/%C3%89toiles%20re%C3%A7ues-19-64748B?style=for-the-badge)
 ![Sur GitHub depuis](https://img.shields.io/badge/Sur%20GitHub%20depuis-2022-64748B?style=for-the-badge)
 
 </div>
@@ -51,11 +51,11 @@ Je construis et j'exploite l'infrastructure d'une communauté de joueurs : APIs 
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM"><b>Cobblemon RLM</b></a> <a href="https://modrinth.com/datapack/cobblemon-rlm"><sup>Modrinth ↗</sup></a><br>
+<a href="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM"><b>Cobblemon RLM</b></a> <a href="https://modrinth.com/datapack/cobblemon-rlm"><sup>Modrinth ↗</sup></a> <a href="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki"><sup>wiki ↗</sup></a><br>
 <sub>Un datapack/ressourcepack fait pour ajouter les fakemon de RLM dans Cobblemon.</sub><br>
 <sub><code>v1.7.2</code> · JavaScript · Java · 420 commits (66 %) · Datapack · L'Antre des Loutres</sub>
 
-<a href="https://github.com/matheo-1712/cobblemon-trainers"><b>Cobblemon Trainers</b></a> <a href="https://modrinth.com/mod/cobblemon-trainers-rerebleue"><sup>Modrinth ↗</sup></a><br>
+<a href="https://github.com/matheo-1712/cobblemon-trainers"><b>Cobblemon Trainers</b></a> <a href="https://modrinth.com/mod/cobblemon-trainers-rerebleue"><sup>Modrinth ↗</sup></a> <a href="https://matheo-1712.github.io/cobblemon-trainers/"><sup>pages ↗</sup></a><br>
 <sub>Make your own trainers, or drop in a datapack that brings them</sub><br>
 <sub><code>v2.4.0</code> · Kotlin · JavaScript · 340 commits (99 %)</sub>
 
@@ -70,7 +70,7 @@ Je construis et j'exploite l'infrastructure d'une communauté de joueurs : APIs 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/L-Antre-des-Loutres/Astroloutre"><b>Astroloutre</b></a><br>
+<a href="https://github.com/L-Antre-des-Loutres/Astroloutre"><b>Astroloutre</b></a> <a href="https://antredesloutres.fr"><sup>site ↗</sup></a><br>
 <sub>Site de l'Antre des Loutres, lieu ou nos utilisateurs peuvent admirer leurs statistiques et…</sub><br>
 <sub><code>v1.9.0</code> · Astro · TypeScript · 401 commits (66 %) · L'Antre des Loutres</sub>
 
@@ -78,7 +78,7 @@ Je construis et j'exploite l'infrastructure d'une communauté de joueurs : APIs 
 <sub>OAPI is a high-performance, asynchronous orchestration API built with Rust. It serves as the…</sub><br>
 <sub><code>v1.2.1</code> · Rust · 165 commits · API REST</sub>
 
-<a href="https://github.com/L-Antre-des-Loutres/Otterbots"><b>Otterbots</b></a><br>
+<a href="https://github.com/L-Antre-des-Loutres/Otterbots"><b>Otterbots</b></a> <a href="https://github.com/L-Antre-des-Loutres/Otterbots/wiki"><sup>wiki ↗</sup></a><br>
 <sub>Un framework de bot Discord adapté à la stack Antre des Loutres, conçu pour simplifier le…</sub><br>
 <sub><code>v1.0.0</code> · TypeScript · 124 commits (98 %) · Bot Discord · L'Antre des Loutres</sub>
 
@@ -90,7 +90,7 @@ Je construis et j'exploite l'infrastructure d'une communauté de joueurs : APIs 
 </tr>
 </table>
 
-### En cours <sub>· 4</sub>
+### En cours <sub>· 7</sub>
 
 <table>
 <tr>
@@ -100,20 +100,32 @@ Je construis et j'exploite l'infrastructure d'une communauté de joueurs : APIs 
 <sub>Ottergames is a Minecraft plugin made to play multiple mini-games in a Wario Ware style.</sub><br>
 <sub>Java · 73 commits (57 %) · Plugin · L'Antre des Loutres</sub>
 
+<a href="https://github.com/L-Antre-des-Loutres/cobblemon-solstice"><b>Cobblemon Solstice</b></a> <a href="https://modrinth.com/datapack/cobblemon-solstice"><sup>Modrinth ↗</sup></a> <a href="https://github.com/L-Antre-des-Loutres/cobblemon-solstice/wiki"><sup>wiki ↗</sup></a><br>
+<sub>Cobblemon Solstice est un addon open source pour Cobblemon qui ajoute des formes régionales…</sub><br>
+<sub><code>v0.1.2</code> pre · JavaScript · 47 commits · L'Antre des Loutres</sub>
+
 <a href="https://github.com/matheo-1712/re-otterbots"><b>Re Otterbots</b></a><br>
 <sub>Refonte d'Otterbots: Un framework de bot Discord adapté à la stack Antre des Loutres, conçu…</sub><br>
 <sub><code>v0.1.3</code> pre · TypeScript · 18 commits</sub>
 
-</td>
-<td width="50%" valign="top">
-
-<a href="https://github.com/matheo-1712/cobblemon-league-screen"><b>Cobblemon League Screen</b></a> <a href="https://modrinth.com/mod/cobblemon-league-screen"><sup>Modrinth ↗</sup></a><br>
-<sub>Cobblemon League Screen est un mod Minecraft open source qui ajoute un écran qui suit le…</sub><br>
-<sub><code>v0.2.1</code> pre · Kotlin · 49 commits</sub>
-
 <a href="https://github.com/matheo-1712/RustSSH"><b>RustSSH</b></a><br>
 <sub>Un client SSH codé en Rust qui a pour but de faciliter la vie des administrateurs de serveurs…</sub><br>
 <sub>Rust · 7 commits</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/matheo-1712/cobblemon-league-screen"><b>Cobblemon League Screen</b></a> <a href="https://modrinth.com/mod/cobblemon-league-screen"><sup>Modrinth ↗</sup></a> <a href="https://matheo-1712.github.io/cobblemon-league-screen/"><sup>pages ↗</sup></a><br>
+<sub>Cobblemon League Screen est un mod Minecraft open source qui ajoute un écran qui suit le…</sub><br>
+<sub><code>v0.3.0</code> pre · Kotlin · JavaScript · 58 commits</sub>
+
+<a href="https://github.com/matheo-1712/cobblemon-megatrainers"><b>Cobblemon Megatrainers</b></a> <a href="https://modrinth.com/datapack/cobblemon-mega-trainers"><sup>Modrinth ↗</sup></a><br>
+<sub>Mega Trainers est un pack open source pour Cobblemon Trainers qui ajoute un dresseur pour…</sub><br>
+<sub><code>v0.3.2</code> pre · 32 commits</sub>
+
+<a href="https://github.com/albanPouch/GestaBox"><b>GestaBox</b></a><br>
+<sub>Base de données SQLite en Rust pour gérer des missions, des employés, des clients et des…</sub><br>
+<sub>Rust · 14 commits (45 %) · albanPouch</sub>
 
 </td>
 </tr>
@@ -166,17 +178,17 @@ Je construis et j'exploite l'infrastructure d'une communauté de joueurs : APIs 
 
 <sub>Date de la dernière sortie quand elle est connue, sinon du dernier push.</sub>
 
+- `2026-12-20` **[Cobblemon Solstice](https://github.com/L-Antre-des-Loutres/cobblemon-solstice)** → `v0.1.2`
+- `2026-12-20` **[Cobblemon League Screen](https://github.com/matheo-1712/cobblemon-league-screen)** → `v0.3.0`
 - `2026-12-16` **[Cobblemon Trainers](https://github.com/matheo-1712/cobblemon-trainers)** → `v2.4.0`
+- `2026-12-09` **[Cobblemon Megatrainers](https://github.com/matheo-1712/cobblemon-megatrainers)** → `v0.3.2`
 - `2026-12-09` **[M.A.T.H.E.O](https://github.com/matheo-1712/M.A.T.H.E.O)** → `v1.2.0`
-- `2026-11-26` **[Cobblemon League Screen](https://github.com/matheo-1712/cobblemon-league-screen)** → `v0.2.1`
 - `2026-11-15` **[Cobblemon RLM](https://github.com/L-Antre-des-Loutres/Cobblemon-RLM)** → `v1.7.2`
-- `2026-10-25` **[Astroloutre](https://github.com/L-Antre-des-Loutres/Astroloutre)** → `v1.9.0`
-- `2026-10-24` **[OAPI](https://github.com/matheo-1712/OAPI)** → `v1.2.1`
 
 ## Stack
 
 <table>
-<tr><td valign="middle"><b>Dans mes projets</b></td><td><sub>TypeScript&nbsp;<sub>8</sub> · JavaScript&nbsp;<sub>4</sub> · Kotlin&nbsp;<sub>3</sub> · Rust&nbsp;<sub>3</sub> · Java&nbsp;<sub>2</sub> · PHP&nbsp;<sub>2</sub> · Assembly&nbsp;<sub>1</sub> · Astro&nbsp;<sub>1</sub> · Blade&nbsp;<sub>1</sub> · C#&nbsp;<sub>1</sub> · C++&nbsp;<sub>1</sub> · HTML&nbsp;<sub>1</sub></sub></td></tr>
+<tr><td valign="middle"><b>Dans mes projets</b></td><td><sub>TypeScript&nbsp;<sub>8</sub> · JavaScript&nbsp;<sub>6</sub> · Rust&nbsp;<sub>4</sub> · Kotlin&nbsp;<sub>3</sub> · Java&nbsp;<sub>2</sub> · PHP&nbsp;<sub>2</sub> · Assembly&nbsp;<sub>1</sub> · Astro&nbsp;<sub>1</sub> · Blade&nbsp;<sub>1</sub> · C#&nbsp;<sub>1</sub> · C++&nbsp;<sub>1</sub> · HTML&nbsp;<sub>1</sub></sub></td></tr>
 <tr><td valign="middle"><b>Backend</b></td><td><a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /></a> <a href="https://www.rust-lang.org/"><img src="https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" /></a> <a href="https://www.php.net/"><img src="https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" /></a> <a href="https://dev.java/"><img src="https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /></a> <a href="https://www.python.org/"><img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /></a></td></tr>
 <tr><td valign="middle"><b>Web</b></td><td><a href="https://nodejs.org/"><img src="https://img.shields.io/badge/-Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" /></a> <a href="https://expressjs.com/"><img src="https://img.shields.io/badge/-Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" /></a> <a href="https://docs.rs/axum/"><img src="https://img.shields.io/badge/-Axum-000000?style=flat-square&logo=rust&logoColor=white" alt="Axum" /></a> <a href="https://laravel.com/"><img src="https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" /></a> <a href="https://nextjs.org/"><img src="https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" /></a> <a href="https://astro.build/"><img src="https://img.shields.io/badge/-Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro" /></a></td></tr>
 <tr><td valign="middle"><b>Données</b></td><td><a href="https://dev.mysql.com/doc/"><img src="https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL" /></a> <a href="https://mariadb.org/"><img src="https://img.shields.io/badge/-MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" alt="MariaDB" /></a> <a href="https://pocketbase.io/docs/"><img src="https://img.shields.io/badge/-PocketBase-B8DBE4?style=flat-square&logo=pocketbase&logoColor=black" alt="PocketBase" /></a></td></tr>
@@ -256,6 +268,6 @@ la veille, au lieu de se vider.
 [![CV](https://img.shields.io/badge/CV-PDF-DC2626?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://matheo-1712.github.io/cv.pdf)
 [![L'Antre des Loutres](https://img.shields.io/badge/Org-L'Antre%20des%20Loutres-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/L-Antre-des-Loutres)
 
-<sub>21 projets collectés · 8 en production · généré automatiquement le 2026-12-20</sub>
+<sub>24 projets collectés · 8 en production · généré automatiquement le 2026-12-21</sub>
 
 </div>
