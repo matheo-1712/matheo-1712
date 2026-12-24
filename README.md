@@ -74,7 +74,7 @@ Je construis et j'exploite les applications d'une communauté de joueurs : site 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/L-Antre-des-Loutres/Astroloutre"><b>Astroloutre</b></a><br>
+<a href="https://github.com/L-Antre-des-Loutres/Astroloutre"><b>Astroloutre</b></a> <a href="https://antredesloutres.fr"><sup>site ↗</sup></a><br>
 <sub>Site de l'Antre des Loutres, lieu ou nos utilisateurs peuvent admirer leurs statistiques et…</sub><br>
 <sub><code>v1.9.0</code> · Astro · TypeScript · 401 commits (66 %) · L'Antre des Loutres</sub>
 
@@ -117,7 +117,7 @@ Je construis et j'exploite les applications d'une communauté de joueurs : site 
 
 <a href="https://github.com/L-Antre-des-Loutres/cobblemon-solstice"><b>Cobblemon Solstice</b></a> <a href="https://modrinth.com/datapack/cobblemon-solstice"><sup>Modrinth ↗</sup></a> <a href="https://github.com/L-Antre-des-Loutres/cobblemon-solstice/wiki"><sup>wiki ↗</sup></a><br>
 <sub>Cobblemon Solstice est un addon open source pour Cobblemon qui ajoute des formes régionales…</sub><br>
-<sub><code>v0.2.0</code> pre · JavaScript · 62 commits · L'Antre des Loutres</sub>
+<sub><code>v0.3.0</code> pre · JavaScript · 62 commits · L'Antre des Loutres</sub>
 
 <a href="https://github.com/matheo-1712/re-otterbots"><b>Re Otterbots</b></a><br>
 <sub>Refonte d'Otterbots: Un framework de bot Discord adapté à la stack Antre des Loutres, conçu…</sub><br>
@@ -178,9 +178,9 @@ Je construis et j'exploite les applications d'une communauté de joueurs : site 
 
 <sub>Date de la dernière sortie quand elle est connue, sinon du dernier push.</sub>
 
+- `2026-12-23` **[Cobblemon Solstice](https://github.com/L-Antre-des-Loutres/cobblemon-solstice)** → `v0.3.0`
 - `2026-12-23` **[Cobblemon League Screen](https://github.com/matheo-1712/cobblemon-league-screen)** → `v1.0.0`
 - `2026-12-22` **[Cobblemon Trainers](https://github.com/matheo-1712/cobblemon-trainers)** → `v2.5.0`
-- `2026-12-22` **[Cobblemon Solstice](https://github.com/L-Antre-des-Loutres/cobblemon-solstice)** → `v0.2.0`
 - `2026-12-21` **[Cobblemon RLM](https://github.com/L-Antre-des-Loutres/Cobblemon-RLM)** → `v1.7.3`
 - `2026-12-09` **[Cobblemon Megatrainers](https://github.com/matheo-1712/cobblemon-megatrainers)** → `v0.3.2`
 - `2026-12-09` **[M.A.T.H.E.O](https://github.com/matheo-1712/M.A.T.H.E.O)** → `v1.2.0`
@@ -268,6 +268,6 @@ la veille, au lieu de se vider.
 [![CV](https://img.shields.io/badge/CV-PDF-DC2626?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://matheo-1712.github.io/cv.pdf)
 [![L'Antre des Loutres](https://img.shields.io/badge/Org-L'Antre%20des%20Loutres-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/L-Antre-des-Loutres)
 
-<sub>24 projets collectés · 9 en production · généré automatiquement le 2026-12-23</sub>
+<sub>24 projets collectés · 9 en production · généré automatiquement le 2026-12-24</sub>
 
 </div>
