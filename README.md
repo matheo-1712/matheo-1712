@@ -268,6 +268,6 @@ la veille, au lieu de se vider.
 [![CV](https://img.shields.io/badge/CV-PDF-DC2626?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://matheo-1712.github.io/cv.pdf)
 [![L'Antre des Loutres](https://img.shields.io/badge/Org-L'Antre%20des%20Loutres-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/L-Antre-des-Loutres)
 
-<sub>24 projets collectés · 9 en production · généré automatiquement le 2026-12-24</sub>
+<sub>24 projets collectés · 9 en production · généré automatiquement le 2026-12-25</sub>
 
 </div>
