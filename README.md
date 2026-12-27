@@ -74,7 +74,7 @@ Je construis et j'exploite les applications d'une communauté de joueurs : site 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/L-Antre-des-Loutres/Astroloutre"><b>Astroloutre</b></a> <a href="https://antredesloutres.fr"><sup>site ↗</sup></a><br>
+<a href="https://github.com/L-Antre-des-Loutres/Astroloutre"><b>Astroloutre</b></a><br>
 <sub>Site de l'Antre des Loutres, lieu ou nos utilisateurs peuvent admirer leurs statistiques et…</sub><br>
 <sub><code>v1.9.0</code> · Astro · TypeScript · 401 commits (66 %) · L'Antre des Loutres</sub>
 
@@ -268,6 +268,6 @@ la veille, au lieu de se vider.
 [![CV](https://img.shields.io/badge/CV-PDF-DC2626?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://matheo-1712.github.io/cv.pdf)
 [![L'Antre des Loutres](https://img.shields.io/badge/Org-L'Antre%20des%20Loutres-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/L-Antre-des-Loutres)
 
-<sub>24 projets collectés · 9 en production · généré automatiquement le 2026-12-26</sub>
+<sub>24 projets collectés · 9 en production · généré automatiquement le 2026-12-27</sub>
 
 </div>
