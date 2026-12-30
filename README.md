@@ -3,7 +3,7 @@
 
 # Mathéo Pérodeau
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=900&color=7C3AED&center=true&vCenter=true&width=680&height=45&lines=D%C3%A9veloppeur+web+full+stack%3BTypeScript+%C2%B7+JavaScript+%C2%B7+Kotlin+%C2%B7+Java+%C2%B7+Astro%3B24+projets+publi%C3%A9s+%C2%B7+9+en+production%3B3+201+commits+%C2%B7+632+pull+requests" alt="Développeur web full stack" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=900&color=7C3AED&center=true&vCenter=true&width=680&height=45&lines=D%C3%A9veloppeur+web+full+stack%3BTypeScript+%C2%B7+JavaScript+%C2%B7+Kotlin+%C2%B7+Java+%C2%B7+Astro%3B24+projets+publi%C3%A9s+%C2%B7+9+en+production%3B3+221+commits+%C2%B7+638+pull+requests" alt="Développeur web full stack" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-matheo--1712.github.io-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://matheo-1712.github.io)
 [![Email](https://img.shields.io/badge/Email-perod.matheo%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:perod.matheo@gmail.com)
@@ -23,9 +23,9 @@ Je construis et j'exploite les applications d'une communauté de joueurs : site 
 
 <div align="center">
 
-[![Commits](https://img.shields.io/badge/Commits-3%20201-7C3AED?style=for-the-badge)](https://github.com/search?q=author%3Amatheo-1712&type=commits)
-[![Pull requests](https://img.shields.io/badge/Pull%20requests-632-7C3AED?style=for-the-badge)](https://github.com/search?q=author%3Amatheo-1712%20type%3Apr&type=pullrequests)
-[![Fusionnées](https://img.shields.io/badge/Fusionn%C3%A9es-619%20%2F%20632-16A34A?style=for-the-badge)](https://github.com/search?q=author%3Amatheo-1712%20type%3Apr%20is%3Amerged&type=pullrequests)
+[![Commits](https://img.shields.io/badge/Commits-3%20221-7C3AED?style=for-the-badge)](https://github.com/search?q=author%3Amatheo-1712&type=commits)
+[![Pull requests](https://img.shields.io/badge/Pull%20requests-638-7C3AED?style=for-the-badge)](https://github.com/search?q=author%3Amatheo-1712%20type%3Apr&type=pullrequests)
+[![Fusionnées](https://img.shields.io/badge/Fusionn%C3%A9es-625%20%2F%20638-16A34A?style=for-the-badge)](https://github.com/search?q=author%3Amatheo-1712%20type%3Apr%20is%3Amerged&type=pullrequests)
 [![Issues](https://img.shields.io/badge/Issues-280-7C3AED?style=for-the-badge)](https://github.com/search?q=author%3Amatheo-1712%20type%3Aissue&type=issues)
 [![Dépôts](https://img.shields.io/badge/D%C3%A9p%C3%B4ts-39-7C3AED?style=for-the-badge)](https://github.com/matheo-1712?tab=repositories)
 [![Projets publiés](https://img.shields.io/badge/Projets%20publi%C3%A9s-24-7C3AED?style=for-the-badge)](https://matheo-1712.github.io)
@@ -76,11 +76,11 @@ Je construis et j'exploite les applications d'une communauté de joueurs : site 
 
 <a href="https://github.com/L-Antre-des-Loutres/Astroloutre"><b>Astroloutre</b></a> <a href="https://antredesloutres.fr"><sup>site ↗</sup></a><br>
 <sub>Site de l'Antre des Loutres, lieu ou nos utilisateurs peuvent admirer leurs statistiques et…</sub><br>
-<sub><code>v1.9.0</code> · Astro · TypeScript · 401 commits (66 %) · L'Antre des Loutres</sub>
+<sub><code>v1.9.1</code> · Astro · TypeScript · 408 commits (66 %) · L'Antre des Loutres</sub>
 
 <a href="https://github.com/matheo-1712/OAPI"><b>OAPI</b></a><br>
 <sub>OAPI is a high-performance, asynchronous orchestration API built with Rust. It serves as the…</sub><br>
-<sub><code>v1.2.1</code> · Rust · 165 commits · API REST</sub>
+<sub><code>v1.2.1</code> · Rust · 171 commits · API REST</sub>
 
 <a href="https://github.com/L-Antre-des-Loutres/Otterbots"><b>Otterbots</b></a> <a href="https://github.com/L-Antre-des-Loutres/Otterbots/wiki"><sup>wiki ↗</sup></a><br>
 <sub>Un framework de bot Discord adapté à la stack Antre des Loutres, conçu pour simplifier le…</sub><br>
@@ -178,12 +178,12 @@ Je construis et j'exploite les applications d'une communauté de joueurs : site 
 
 <sub>Date de la dernière sortie quand elle est connue, sinon du dernier push.</sub>
 
+- `2026-12-29` **[Astroloutre](https://github.com/L-Antre-des-Loutres/Astroloutre)** → `v1.9.1`
 - `2026-12-29` **[Cobblemon Trainers](https://github.com/matheo-1712/cobblemon-trainers)** → `v2.6.1`
 - `2026-12-28` **[Cobblemon Solstice](https://github.com/L-Antre-des-Loutres/cobblemon-solstice)** → `v0.4.0`
 - `2026-12-23` **[Cobblemon League Screen](https://github.com/matheo-1712/cobblemon-league-screen)** → `v1.0.0`
 - `2026-12-21` **[Cobblemon RLM](https://github.com/L-Antre-des-Loutres/Cobblemon-RLM)** → `v1.7.3`
 - `2026-12-09` **[Cobblemon Megatrainers](https://github.com/matheo-1712/cobblemon-megatrainers)** → `v0.3.2`
-- `2026-12-09` **[M.A.T.H.E.O](https://github.com/matheo-1712/M.A.T.H.E.O)** → `v1.2.0`
 
 ## Stack
 
@@ -268,6 +268,6 @@ la veille, au lieu de se vider.
 [![CV](https://img.shields.io/badge/CV-PDF-DC2626?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://matheo-1712.github.io/cv.pdf)
 [![L'Antre des Loutres](https://img.shields.io/badge/Org-L'Antre%20des%20Loutres-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/L-Antre-des-Loutres)
 
-<sub>24 projets collectés · 9 en production · généré automatiquement le 2026-12-29</sub>
+<sub>24 projets collectés · 9 en production · généré automatiquement le 2026-12-30</sub>
 
 </div>
